@@ -1,0 +1,2 @@
+* [Warcraft 3 WE Ability Insight](https://docs.google.com/document/d/1z17FTnhyfVL87tJgLmwWks3Low6TuQ0tjfKHXBELWpo/edit): Provides deep information about how Warcraft III abilities work.
+* [Hero experience required per level](https://docs.google.com/spreadsheets/d/1wOROkHrKyzqWVR-ocdrdJuRjJ_vkqo_ImQKl3aOTZbY): A tool for calculating how much experience a hero needs to reach a certain level in Warcraft Legacies.
