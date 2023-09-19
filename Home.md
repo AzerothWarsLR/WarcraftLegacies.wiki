@@ -31,5 +31,5 @@ Warcraft Legacies uses a custom build system; map files are stored as .json inst
 7. Your changes should now be reflected in the `mapdata\WarcraftLegacies` folder. These changes can be committed back to version control.
 
 ## Code Documentation
-* Documentation specific to this project can be found [here](https://azerothwarslr.github.io/WarcraftLegacies/). It is still a work-in-progress.
+* There is no documentation specific to this project, but attempts have been made to keep the code readable, and there are plenty of explanatory comments.
 * You will also need to understand the Warcraft 3 API. Unfortunately documentation is scarce, but method signatures can be found [here](https://github.com/Drake53/War3Api/blob/master/src/War3Api.Common/Common/Common.cs). I recommend using [Hive Workshop](https://www.hiveworkshop.com/) Discord or forum if you need more information.
