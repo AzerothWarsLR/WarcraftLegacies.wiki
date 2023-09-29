@@ -7,7 +7,17 @@ You can use any image you find as an icon, as long as you can provide credits. B
 
 You can view every icon in World of Warcraft here, if you need an easy source: https://www.wowhead.com/icons
 
-## Unit, building, and spell names
+## Abilities
+Keeping abilities consistent and clear is key to making Warcraft: Legacies easy to understand.
+0. Prioritize clarity first and foremost, even if it makes the ability seem less interesting.
+1. Abilities should thematically fit the unit they're on; you wouldn't expect to see a Footman with a healing ability.
+2. An ability's mechanics must correlate with the theme of the ability. For instance, holy-themed abilities should involve healing or supporting, while fire themed abilities should involve direct damage and damage over time.
+3. Abilities with identical mechanics must have identical names and icons. They _may_ have different visual effects, but avoid it if possible. 
+4. Abilities with different mechanics must have different names and icons.
+5. Buffs applied by abilities must share the same name and icon as the applying ability, _unless_ the ability's tooltip specifically calls out that it applies a different buff. For instance, abilities that stun can apply Stunned, while abilities that cripple can apply Cripple.
+Many of these rules may be unintuitive to long-time Warcraft III players, as map developers tend to prioritize flavour over gameplay clarity. We are simply putting in an extraordinary level of effort.
+
+## Units and buildings
 We must maintain a consistent writing style when determining the names for units, buildings, and spells. These are as follows:
 
 1. Use the name to communicate both the flavour and mechanics of the object.
