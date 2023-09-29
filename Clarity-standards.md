@@ -24,4 +24,4 @@ We must maintain a consistent writing style when determining the names for units
 1. Use the name to communicate both the flavour and mechanics of the object.
 2. If it is our version of a vanilla WC3 object, keep the original name when it does not directly conflict with any of the other guidelines.
 3. Keep names brief and clear, preferring to use one or two words not including “of”, “the”, or “and”. E.g. "Aviary" is better than "Wildhammer Aviary" as the former communicates the flavour and function of the building adequately.
-4. Prefer names being unique. This is less important for buildings than it is for units. 
+4. Unit names must be unique. Building names _should_ be unique, but this is less important.
