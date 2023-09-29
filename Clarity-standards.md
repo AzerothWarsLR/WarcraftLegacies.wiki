@@ -15,6 +15,7 @@ Keeping abilities consistent and clear is key to making Warcraft: Legacies easy 
 3. Abilities with identical mechanics must have identical names and icons. They _may_ have different visual effects, but avoid it if possible. 
 4. Abilities with different mechanics must have different names and icons.
 5. Buffs applied by abilities must share the same name and icon as the applying ability, _unless_ the ability's tooltip specifically calls out that it applies a different buff. For instance, abilities that stun can apply Stunned, while abilities that cripple can apply Cripple.
+
 Many of these rules may be unintuitive to long-time Warcraft III players, as map developers tend to prioritize flavour over gameplay clarity. We are simply putting in an extraordinary level of effort.
 
 ## Units and buildings
