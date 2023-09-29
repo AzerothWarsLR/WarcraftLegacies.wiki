@@ -9,7 +9,6 @@ You can view every icon in World of Warcraft here, if you need an easy source: h
 
 ## Abilities
 Keeping abilities consistent and clear is key to making Warcraft: Legacies easy to understand.
-0. Prioritize clarity first and foremost, even if it makes the ability seem less interesting.
 1. Abilities should thematically fit the unit they're on; you wouldn't expect to see a Footman with a healing ability.
 2. An ability's mechanics must correlate with the theme of the ability. For instance, holy-themed abilities should involve healing or supporting, while fire themed abilities should involve direct damage and damage over time.
 3. Abilities with identical mechanics must have identical names and icons. They _may_ have different visual effects, but avoid it if possible. 
