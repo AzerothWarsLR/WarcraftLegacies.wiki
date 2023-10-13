@@ -1,0 +1,9 @@
+### Protected branches
+We have two protected branches, `main` and `dev`. `main` contains all content that is ready for the next release, while `dev` contains any changes to be included in the next upcoming major release.
+Contributors may commit content to either `main` or `dev` via Pull Request. All Pull Requests must be approved by [YakaryBovine](https://github.com/YakaryBovine). Changes that substantially impact balance should also be reviewed by a team member competent in that area. Pull Requests should target `main` if they contain only bug fixes or trivial balance changes, and should target `dev` otherwise.
+
+### Releases
+All releases are published from the `main` branch. Minor releases simply contain any changes in `main` that have been committed since the last release. Major releases, on the other hand, should contain all changes; thus, `dev` should be back-merged into `main` prior to publishing a release from `main`.
+
+### Philosophy
+We aim to build a game that players can enjoy without experiencing bugs that obstruct their enjoyment. That's not entirely realistic, but we aspire to it anyway. We expect that new features will almost always introduce new bugs. Thus, to have any hope of releasing bug-free versions, we must avoid adding features in the same version that we fix bugs. Instead, we fix all known bugs in Minor versions until we're satisfied, _then_ release features in a subsequent Major version. This should result in there being a fully-fixed Major-Minor version of every Major release that we do.
