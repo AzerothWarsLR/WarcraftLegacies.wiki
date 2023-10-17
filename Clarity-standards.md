@@ -17,10 +17,18 @@ Keeping abilities consistent and clear is key to making Warcraft: Legacies easy 
 
 Many of these rules may be unintuitive to long-time Warcraft III players, as map developers tend to prioritize flavour over gameplay clarity. We are simply putting in an extraordinary level of effort.
 
-## Units and buildings
+## Unit and building names
 We must maintain a consistent writing style when determining the names for units, buildings, and spells. These are as follows:
 
 1. Use the name to communicate both the flavour and mechanics of the object.
 2. If it is our version of a vanilla WC3 object, keep the original name when it does not directly conflict with any of the other guidelines.
 3. Keep names brief and clear, preferring to use one or two words not including “of”, “the”, or “and”. E.g. "Aviary" is better than "Wildhammer Aviary" as the former communicates the flavour and function of the building adequately.
 4. Unit names must be unique. Building names _should_ be unique, but this is less important.
+
+## Building extended tooltips
+Building extended tooltips should be used to succinctly communicate the function of the building, followed by what it trains, what it researches, what it casts, and what it upgrades to. It should not be used to communicate flavour; the name and appearance of the building should be completely sufficient for that. A good example of a building tooltip is as follows:
+```
+Primary troop production building.
+**Trains:** Space Marine, Psyknight, Barbarian
+**Researches:** Strongmen, Big Swords
+```
