@@ -28,6 +28,8 @@ We must maintain a consistent writing style when determining the names for units
 ## Building extended tooltips
 Building extended tooltips should be used to succinctly communicate the function of the building, followed by what it trains, what it researches, what it casts, and what it upgrades to. It should not be used to communicate flavour; the name and appearance of the building should be completely sufficient for that. A good example of a building tooltip, without the formatting and colouring we would normally use in-game, is as follows:
 
-```Primary troop production building.
+```
+Primary troop production building.
 Trains: Space Marine, Psyknight, Barbarian
-Researches: Strongmen, Big Swords```
+Researches: Strongmen, Big Swords
+```
