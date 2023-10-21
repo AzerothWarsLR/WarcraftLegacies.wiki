@@ -8,3 +8,6 @@ We acknowledge that each team member brings to the team a vastly different set o
 
 ### Respect the work
 As developers, we know that it takes hard work to develop Warcraft Legacies. We recognize that getting things done is the hardest part, and we respect the efforts of those doing the work. When we see hard work being done by others, we empower them to achieve their goals.
+
+### Be enthusiasts
+We are in this team because we're enthusiastic about Warcraft Legacies, mod development, or both. We offer our time to the project freely, receiving no monetary compensation in return. We give only as much as we are willing and able to give.
