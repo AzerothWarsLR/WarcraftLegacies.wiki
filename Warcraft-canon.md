@@ -14,7 +14,7 @@ Warcraft: Legacies is based within the Warcraft universe, and tries to stay fait
 | World of Warcraft: Cataclysm | Non-canon |
 | World of Warcraft: Mists of Pandaria | Semi-canon |
 | World of Warcraft: Warlords of Draenor | Non-canon |
-| World of Warcraft: Legion | Canon |
+| World of Warcraft: Legion | Semi-canon |
 | World of Warcraft: Shadowlands | Non-canon |
 | World of Warcraft: Dragonflight | Non-canon |
 
@@ -22,3 +22,6 @@ Warcraft: Legacies is based within the Warcraft universe, and tries to stay fait
 
 #### World of Warcraft: Mists of Pandaria
 Mists of Pandaria introduces a new Asia-inspired continent, Pandaria, and several civilizations representing the people there. Pandaria is too self-contained to faithfully represent in the intertwined conflict of Legacies. However, Garrosh Hellscream is a compelling character and a useful tool to expand the lore of the Warsong Clan, who would otherwise have their story cut short within days of landing in Kalimdor.
+
+#### World of Warcraft: Legion
+Legion introduces a version of the Broken Isles that is mostly still intact, thriving with multiple civilizations including the Nightborne. It also fleshes out the Burning Legion and their forces, particularly their mechanical side. We accept most of the lore from Legion, but our Broken Isles remains broken and we pretend the Nightborne sunk with it.
