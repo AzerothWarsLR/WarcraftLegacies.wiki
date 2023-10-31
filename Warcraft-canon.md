@@ -16,7 +16,7 @@ Warcraft: Legacies is based within the Warcraft universe, and tries to stay fait
 | World of Warcraft: Warlords of Draenor | Non-canon |
 | World of Warcraft: Legion | Canon |
 | World of Warcraft: Shadowlands | Non-canon |
-| World of Warcraft: Dragonflight | Non -canon |
+| World of Warcraft: Dragonflight | Non-canon |
 
 ### Semi-canon sources
 
