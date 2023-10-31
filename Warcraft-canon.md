@@ -1,7 +1,7 @@
 Warcraft: Legacies is based within the Warcraft universe, and tries to stay faithful to the Blizzard-established canon whenever possible. However, not all lore is created equal in the eyes of the Legacies team. Some sources of canon, such as Warcraft 3, are sacred. Other sources have limited amounts of lore that we pick and choose from, while others still are treated as non-canonical. The table below summarizes these sources of canon, categorizing them either as "canon", "semi-canon", or "non-canon". Further explanations regarding semi-canon sources are described underneath.
 
 ### Definition of canon
-Herein, canon refers to the claims that a given source makes about the state of the Warcraft universe. It does not necessarily refer to the actual events that take place in the story. For instance, we consider World of Warcraft canon, even though we don't want to introduce a Horde vs. Alliance dynamic into our series of events.
+Herein, canon refers to the claims that a given source makes about the state of the Warcraft universe within or near the timeline represented by Warcraft: Legacies. It does not necessarily care about events that take place after that. For instance, we consider World of Warcraft canon, even though we don't want to introduce a Horde vs. Alliance dynamic into our series of events.
 
 ### Table of canonicity
 
