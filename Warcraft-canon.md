@@ -18,6 +18,7 @@ Herein, canon refers to the claims that a given source makes about the state of 
 | World of Warcraft: Mists of Pandaria | Semi-canon |
 | World of Warcraft: Warlords of Draenor | Non-canon |
 | World of Warcraft: Legion | Semi-canon |
+| World of Warcraft: Battle for Azeroth | Canon |
 | World of Warcraft: Shadowlands | Non-canon |
 | World of Warcraft: Dragonflight | Non-canon |
 
