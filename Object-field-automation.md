@@ -12,3 +12,8 @@ Gold bounty is determined based primarily on unit levels, and is further modifie
 Tooltips are composed based on a large number of fields, including but not limited to Units Trained, Researches Available, and Abilities known. This ensures that unit tooltips provide useful and accurate information to the player, in a format that is completely consistent between units.
 
 Developers still control one aspect of the tooltip, which is the first line. This should be used for either flavour, or to describe the core functionality of the unit.
+
+## Researches
+
+### Tooltip
+Research Tooltips are based on the research name, so the Tooltip for "Storm Crow Form" becomes "Research Storm Crow Form".
