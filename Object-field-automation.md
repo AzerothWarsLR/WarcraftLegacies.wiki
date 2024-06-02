@@ -6,7 +6,7 @@ We are making strides to automate the filling-in of certain object fields in Leg
 Unit levels are determined based on a complex formula involving hit points, movement type, attack type, and other elements. This ensures that units give appropriate amounts of experience for their strength.
 
 ### Gold bounty awarded
-Gold bounty is determined based primarily on unit levels, and is further modified by maximum health. This ensures that creeps give appropriate amounts of gold for their strength/
+Gold bounty is determined based primarily on unit levels, and is further modified by maximum health. This ensures that creeps give appropriate amounts of gold for their strength.
 
 ### Tooltip - extended
 Tooltips are composed based on a large number of fields, including but not limited to Units Trained, Researches Available, and Abilities known. This ensures that unit tooltips provide useful and accurate information to the player, in a format that is completely consistent between units.
