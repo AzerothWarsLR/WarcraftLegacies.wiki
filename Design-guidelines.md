@@ -1,3 +1,10 @@
+# Demi-heroes
+Demi-heroes are ordinary units with a limit of 1, a gold cost of 100, and a hero inventory. They are trained from the Altar, have unique abilities, and represent significant lore characters from the faction.
+
+Unfortunately, they also have a large micro cost and bloat faction's hero squad rosters. We are thus aiming to **remove all demi-heroes** and not add any new ones. Some demi-heroes have unique abilities or offer significant power to their faction, so when we remove a demi-hero we should look to compensate the faction in some way.
+
+# Hero Abilities
+
 Below are some general guidelines on how heroes and their abilities should be designed. 
 Note that these are merely guidelines; if you need to break the mold to achieve a particular design, that's okay... But you should be able to explain what you're doing, and why it's necessary to be inconsistent in that particular case.
 
