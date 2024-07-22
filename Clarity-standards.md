@@ -5,6 +5,8 @@ You can't use an icon if it's already used for something else, so often you'll n
 
 You can use any image you find as an icon, as long as you can provide credits. ButtonManager can be used to convert images to icons, found here: https://www.hiveworkshop.com/threads/button-manager-v1-8-2.116280/
 
+Abilities that offer both activation and deactivation, like Immolation, require unique yet interconnected icons for each state. This approach ensures visual clarity and differentiation however as this is hard to achieve, you'll often need to use ButtonManager to swap the colours of your chosen icon instead. A short guide can be found here: https://docs.google.com/document/d/1_-9x_nqQFD3uISg7NlnpytD3nN_4OzWStjZiC866LgM/edit?usp=sharing
+
 You can view every icon in World of Warcraft here, if you need an easy source: https://www.wowhead.com/icons
 
 ## Abilities
