@@ -1,6 +1,6 @@
 ### How to release
 1. Update the appsettings.json file to contain the new version number and push it to the main branch
-2. Using the "Warcraft Legacies: Publish" launch configuration in Visual Studio, publish Warcraft Legacies on your local machine to produce a .w3x file in the `maps\published`\ directory
+2. Using the "Warcraft Legacies: Publish" launch configuration in Visual Studio, publish Warcraft Legacies on your local machine to produce a .w3x file in the `maps\published` directory
 3. [Draft a new release on GitHub](https://github.com/AzerothWarsLR/WarcraftLegacies/releases). The name and tag should be the version being released
 4. Upload the .w3x file you produced to the release
 5. Add release notes to the description field; this can either be a bullet-point list or a Google Doc
