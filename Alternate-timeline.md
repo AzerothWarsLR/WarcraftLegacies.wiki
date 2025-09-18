@@ -5,3 +5,6 @@ The Cult of the Damned has infiltrated Lordaeron and infected it with the Plague
 
 # Divergence points
 Divergence points refer to changes to canon events that have occurred before the start of the game. They in turn influence a divergent state in the possible stories and events that happen during the game.
+
+## Divergence #1: Illidan
+Illidan escaped from the Barrow Den long ago. He sought out and consumed the Skull of Gul'dan himself, stealing it from the Dalaran dungeons without the help of Arthas or Tichondrius. Using the power of the Skull, he raised the Broken Isles from the ocean floor and allied himself with the Naga. Knowing that the Burning Legion would eventually return, he opened a portal to Outland. He recruited Akama and the Draenei and assaulted Magtheridon's Black Temple. Illidan's victory was decisive, but rather than killing the Pit Lord, he demanded obedience from him and his Fel Orcs. This decision led to Akama and his Draenei abandoning the cause and returning to the wastes. Illidan leaves Outland and returns to the Broken Isles in search of power. Soon, the Dark Portal will open, forcing him to regroup his forces as the kingdoms of Ironforge, Stormwind, and Kul'tiras suddenly arrive on his doorstep.
