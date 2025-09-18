@@ -1,0 +1,7 @@
+Warcraft: Legacies builds on the story established in the Warcraft games, with a focus on Warcraft III. However, Legacies' gameplay is contingent on having several concurrent conflicts between major characters. Thus, it takes place in an alternate universe where certain key events either happened in a different order or did not happen at all.
+
+# Timeline overview
+The Cult of the Damned has infiltrated Lordaeron and infected it with the Plague of Undeath, moments away from unleashing the Scourge and beginning the Third War. The Frostwolf and Warsong clans, spurred on by Medivh's prophecy, have landed on the shores of Kalimdor and fallen victim to Mannoroth's fel blood. In southern Kalimdor, the Old Gods N'zoth and C'thun and Windlord Al'akir plot together to recreate the Black Empire on Azeroth. Illidan has consumed the Skull of Gul'dan and subjugated Magtheridon and his Fel Orcs. The Dark Portal is about to reopen, forcing the Alliance into a war it is not ready for.
+
+# Divergence points
+Divergence points refer to changes to canon events that have occurred before the start of the game. They in turn influence a divergent state in the possible stories and events that happen during the game.
