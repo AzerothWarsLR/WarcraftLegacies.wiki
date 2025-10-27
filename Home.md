@@ -9,11 +9,9 @@ Welcome to the Warcraft Legacies wiki. It contains guidance on contributing chan
 Follow these steps to contribute changes to the Warcraft Legacies project. This section assumes that you have not contributed before.
 
 1. Use Github Desktop, Visual Studio, or Jetbrains Rider to clone the repository at https://github.com/AzerothWarsLR/WarcraftLegacies
-4. Pull the `main` branch
-5. Make a local new branch based on `main`
-6. Run the `Launcher: WarcraftLegacies: Convert MapData to W3X` launch configuration
-6. Make the changes you want to make using either Visual Studio or the World Editor
-7. If you used the World Editor to make any changes, run the `Launcher: WarcraftLegacies: Convert W3X to MapData` launch configuration
+4. Pull the `dev` branch
+5. Make a local new branch based on `dev`
+6. Make the changes you want to make
 7. Commit your changes to your local branch
 7. Ensure that your local branch is up to-do-date with `main`; if it's not, merge `main` into your local branch
 12. Push your changes
@@ -23,12 +21,12 @@ Follow these steps to contribute changes to the Warcraft Legacies project. This 
 ## Editing object data
 Warcraft Legacies uses a custom build system; map files are stored as .json instead of binaries, which makes editing object data and committing it a little complicated. Here's how you can do it:
 1. Clone the repository to your local machine.
-2. Run the `WarcraftLegacies.Launcher` project from Visual Studio using the `WarcraftLegacies: MapData to W3X` launch etting.
-3. Check the `maps` folder; you should have a new folder called `WarcraftLegacies.w3x`.
-4. Open `WarcraftLegacies.w3x` using the Warcraft 3 World Editor.
-5. Make any changes you want to make in the Editor, then save the map.
-6. Using Visual Studio, run `WarcraftLegacies: W3X to MapData`.
-7. Your changes should now be reflected in the `mapdata\WarcraftLegacies` folder. These changes can be committed back to version control.
+2. Run the `WarcraftLegacies.Launcher` project from Visual Studio using the `WarcraftLegacies: MapData to W3X` launch setting
+3. Check the `maps` folder; you should have a new folder called `WarcraftLegacies.w3x`
+4. Open `WarcraftLegacies.w3x` using [text](https://github.com/stijnherfst/HiveWE/releases)
+5. Make any changes you want to make in the Editor, then save the map
+6. Using Visual Studio, run `WarcraftLegacies: W3X to MapData`
+7. Your changes should now be reflected in the `mapdata\WarcraftLegacies` folder. These changes can be committed back to version control
 
 ## Code Documentation
 * There is no documentation specific to this project, but attempts have been made to keep the code readable, and there are plenty of explanatory comments.
