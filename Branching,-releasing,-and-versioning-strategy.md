@@ -8,9 +8,10 @@
 
 ### Release branches
 We have two protected branches, `main` and `dev`. `main` contains all content that is ready for the next release, while `dev` contains any changes to be included in the next upcoming major release.
-Contributors may commit content to either `main` or `dev` via Pull Request. All Pull Requests must be approved by [YakaryBovine](https://github.com/YakaryBovine). Changes that substantially impact balance should also be reviewed by a team member competent in that area. Pull Requests should target `main` if they contain only bug fixes or trivial balance changes, and should target `dev` otherwise.
 
-All releases are published from the `main` branch. Minor releases simply contain any changes in `main` that have been committed since the last release. Major releases, on the other hand, should contain all changes; thus, `dev` should be back-merged into `main` prior to publishing a release from `main`.
+Contributors may commit content to either `main` or `dev` via Pull Request. All Pull Requests must be approved by [YakaryBovine](https://github.com/YakaryBovine). Changes that substantially impact balance should also be reviewed by a team member competent in that area. If a change contains only bug fixes or numerical balance changes, it should be merged into `main` and `main` should then be merged into `dev`. If the change is larger, it should be merged into `dev`.
+
+All releases are published from the `main` branch. Minor releases simply contain any changes in `main` that have been committed since the last release. Major releases, on the other hand, should contain all changes; thus, `main` should be rebased onto `dev` prior to publishing a release from `main`.
 
 ### Versioning
 We follow a modified version of [semantic versioning](https://semver.org/). The full version is three integers separated by a dot in the format `OVERHAUL.MAJOR.MINOR`, e.g. `1.16.9`. We increment `OVERHAUL` by 1 when the nature of the game has radically changed, `MAJOR` by 1 when features are added, changed, or removed, or `MINOR` by 1 when bugs are fixed or numerical balances change are made. Incrementing `OVERHAUL` resets `MAJOR` and `MINOR` to 0, and incrementing `MAJOR` resets `MINOR` to 0.
