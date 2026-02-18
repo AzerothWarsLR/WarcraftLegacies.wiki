@@ -16,6 +16,6 @@ We are free to use elements from any other Warcraft medium, ranging from World o
 Post-WC3 worldbuilding is just a tool we use to tell a new story, filling in the gaps Warcraft III left. We have no particular goal of including anything from World of Warcraft solely for its own sake, and we will freely leave out content that doesn't feel fitting or high quality enough to use. The map remains focused on Warcraft III as a clear priority.
 
 ## Semi-original works
-Instead of trying to tell a post-Warcraft III story that follows the World of Warcraft narrative, we follow a narrative specific to Warcraft Legacies. It's a "what if?", exploring the events beyond Warcraft III without getting bogged down in MMORPG style storytelling. The storytelling we do here becomes "canon" to the map, and must be respected in subsequent content. In short, we must not contradict ourselves!
+Instead of trying to tell a post-Warcraft III story that follows the World of Warcraft narrative, we follow a narrative specific to Warcraft Legacies. It's a "what if?", exploring what might have happened after Warcraft III without getting bogged down in MMORPG style storytelling. The storytelling we do here becomes "canon" to the map, and must be respected in subsequent content. In short, we must not contradict ourselves!
 
 While we are free to write original _narrative_, we completely avoid original locations, characters, and artifacts. Artistic features such as those must ultimately be drawn from Warcraft works.
