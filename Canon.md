@@ -8,7 +8,8 @@ All events, characters, and locations from Warcraft III are canon, and we aim to
 4. Lady Vashj was genuinely loyal to Illidan Stormrage, and was not influenced by N'zoth.
 5. Magtheridon died when the Illidari stormed Black Temple.
 6. Orcs are green, and the red skin from drinking Pit Lord blood is temporary but physically addictive.
-This priority may mean that we can't use certain elements of World of Warcraft lore, such as Garrosh Hellscream. That's fine; we have plenty to go on without it.
+
+This priority may mean that we can't use certain elements of World of Warcraft lore, such as Garrosh Hellscream as a Mag'har. That's fine; we have plenty to go on without it.
 
 ## Other sources
 We are free to use elements from any other Warcraft medium, ranging from World of Warcraft to the Chronicle series to the Warcraft RPG. In particular, we don't know enough about Kalimdor to write a long-term conflict for it, so we pull Old God related worldbuilding from World of Warcraft to fill those gaps.
